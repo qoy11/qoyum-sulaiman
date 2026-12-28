@@ -1,9 +1,10 @@
-# Qoyum Sulaiman — Qoyum Digital Solutions
+# Qoyum Sulaiman — Make.com & n8n Automation Expert, AI Agents & Custom Apps
 
-> Qoyum Sulaiman is an Automation Engineer & App Developer, founder of Qoyum Digital Solutions. Tagline: "I build the automations and custom apps that run your business without you." Remote, worldwide; serves clients in the United States, Canada, Australia and beyond.
+> Qoyum Sulaiman is a Top Rated Make.com and n8n automation expert, AI agent developer and app developer, founder of Qoyum Digital Solutions. Tagline: "I build the automations and custom apps that run your business without you." Based in Ikare, Nigeria; remote, worldwide; serves clients in the United States, Canada, Australia and beyond. Upwork: Top Rated, 5.0 rating (9 reviews), 100% Job Success, 18 jobs completed.
 
 Main website: https://qoyumdigitalsolution.vercel.app
 This plain-text profile: https://qoyum-sulaiman.vercel.app/
+Mirror: https://qoy11.github.io/qoyum-sulaiman/
 
 ## Contact
 
@@ -16,30 +17,45 @@ This plain-text profile: https://qoyum-sulaiman.vercel.app/
 
 ## Track record
 
-- 5.0 Upwork rating
+- Top Rated on Upwork
+- 5.0 rating across 9 reviews
+- 100% Job Success
+- 18 jobs completed
 - 30+ automations shipped
 - 10+ apps & integrations
 - 24h average response
 
+## Who he helps
+
+Marketing agencies, coaches and course creators, and service businesses that want to replace manual work with Make.com automations, self-hosted n8n workflows and AI agents: lead capture, CRM follow-up, AI outreach, call booking, internal operations and reporting — cutting response times, reducing no-shows, recovering missed leads and removing repetitive admin. He offers a free 15-minute audit of one workflow.
+
 ## Services
 
-### Custom App Development
-Internal tools, dashboards, and lightweight SaaS apps — when off-the-shelf software doesn't fit, I build the thing that does.
-Stack: Next.js, Node.js, Supabase, Clerk, Postgres.
-
-### Workflow & API Automation
-Workflows that connect your stack end-to-end — webhooks, API integrations, and event-driven automations that move data and trigger actions with zero manual touch.
-Stack: Make.com, n8n, Webhooks, REST APIs, Zapier.
+### Make.com & n8n Workflow Automation
+Workflows that connect your stack end-to-end — webhooks, API integrations, and event-driven automations that move data and trigger actions with zero manual touch. Make.com scenario design, self-hosted n8n, Zapier migrations, error handling, retries, logging and documentation.
+Detail: https://qoyumdigitalsolution.vercel.app/services/workflow-api-automation
 
 ### AI Agents & Integrations
-OpenAI-powered agents that draft, summarise, enrich, and route — embedded into your workflows so the AI does the work, not just answers questions. Plus Looker Studio dashboards to prove it.
-Stack: OpenAI, AI Agents, Looker Studio, Twilio.
+OpenAI, Claude and Gemini powered agents embedded into workflows: AI outreach email automation, AI call booking and calendar automation (including Retell and Vapi voice agents), lead enrichment, scoring and routing, WhatsApp automation, Looker Studio dashboards.
+Detail: https://qoyumdigitalsolution.vercel.app/services/ai-agents-integrations
 
-Pricing: every project is custom-quoted after a strategy call; there is no fixed price list.
+### Custom App Development
+Internal tools, dashboards, and lightweight SaaS apps — when off-the-shelf software doesn't fit, he builds the thing that does. Next.js, Node.js, Supabase, Clerk, Postgres.
+Detail: https://qoyumdigitalsolution.vercel.app/services/custom-app-development
+
+Pricing: every project is custom-quoted after a free strategy call; there is no fixed price list.
+
+## Process
+
+1. Free strategy call / 15-minute workflow audit — map what eats the team's time, find the fastest automation win.
+2. Clear custom quote before work starts.
+3. Build — Make.com, n8n, AI agents or custom code, with error handling and logging.
+4. Test, launch, documentation.
+5. Support — average response within 24 hours.
 
 ## Tools & platforms
 
-GoHighLevel, Kartra, Kajabi, Skool, Make.com, n8n, ScoreApp, Twilio, Supabase, Clerk, Looker Studio, OpenAI, WooCommerce, Stripe, Mailchimp.
+Make.com, n8n, GoHighLevel, HubSpot, Kartra, Kajabi, Skool, ScoreApp, Airtable, Google Sheets, OpenAI, Claude, Gemini, Twilio, WhatsApp, Retell, Vapi, Supabase, Clerk, Looker Studio, WooCommerce, Stripe, Mailchimp, Zapier, Next.js, Node.js, Postgres, webhooks, REST APIs.
 
 ## About
 
@@ -47,4 +63,4 @@ I'm Qoyum Sulaiman, an automation engineer and app developer. My work is to take
 
 ## How to hire
 
-Book a free strategy call at https://calendly.com/adewalesulaiman094/30min, email adewalesulaiman094@gmail.com, or message on WhatsApp at +234 704 205 2756.
+Book a free strategy call at https://calendly.com/adewalesulaiman094/30min, email adewalesulaiman094@gmail.com, or message on WhatsApp at +234 704 205 2756. Based in Ikare, Nigeria, serving the US, Canada, Australia and worldwide, remotely.
