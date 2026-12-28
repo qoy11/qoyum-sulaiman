@@ -1,0 +1,50 @@
+# Qoyum Sulaiman — Qoyum Digital Solutions
+
+> Qoyum Sulaiman is an Automation Engineer & App Developer, founder of Qoyum Digital Solutions. Tagline: "I build the automations and custom apps that run your business without you." Remote, worldwide; serves clients in the United States, Canada, Australia and beyond.
+
+Main website: https://qoyumdigitalsolution.vercel.app
+This plain-text profile: https://qoyum-sulaiman.vercel.app/
+
+## Contact
+
+- Email: adewalesulaiman094@gmail.com
+- Phone / WhatsApp: +234 704 205 2756 (https://wa.me/2347042052756)
+- Book a free strategy call: https://calendly.com/adewalesulaiman094/30min
+- LinkedIn: https://www.linkedin.com/in/qoyum-sulaiman-16765a436
+- Instagram: https://www.instagram.com/qoyum_solution
+- Upwork: https://www.upwork.com/freelancers/~01f144d427018bee41
+
+## Track record
+
+- 5.0 Upwork rating
+- 30+ automations shipped
+- 10+ apps & integrations
+- 24h average response
+
+## Services
+
+### Custom App Development
+Internal tools, dashboards, and lightweight SaaS apps — when off-the-shelf software doesn't fit, I build the thing that does.
+Stack: Next.js, Node.js, Supabase, Clerk, Postgres.
+
+### Workflow & API Automation
+Workflows that connect your stack end-to-end — webhooks, API integrations, and event-driven automations that move data and trigger actions with zero manual touch.
+Stack: Make.com, n8n, Webhooks, REST APIs, Zapier.
+
+### AI Agents & Integrations
+OpenAI-powered agents that draft, summarise, enrich, and route — embedded into your workflows so the AI does the work, not just answers questions. Plus Looker Studio dashboards to prove it.
+Stack: OpenAI, AI Agents, Looker Studio, Twilio.
+
+Pricing: every project is custom-quoted after a strategy call; there is no fixed price list.
+
+## Tools & platforms
+
+GoHighLevel, Kartra, Kajabi, Skool, Make.com, n8n, ScoreApp, Twilio, Supabase, Clerk, Looker Studio, OpenAI, WooCommerce, Stripe, Mailchimp.
+
+## About
+
+I'm Qoyum Sulaiman, an automation engineer and app developer. My work is to take the repetitive, error-prone, soul-draining work off your team's plate — and replace it with systems that run themselves. From Make.com and n8n workflow automations to custom Node.js services, AI agents, and internal tools wired into Supabase and your CRM — I architect, build, and ship the software layer that makes a business actually operate.
+
+## How to hire
+
+Book a free strategy call at https://calendly.com/adewalesulaiman094/30min, email adewalesulaiman094@gmail.com, or message on WhatsApp at +234 704 205 2756.
