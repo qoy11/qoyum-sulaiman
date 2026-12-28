@@ -2,7 +2,7 @@
 
 > Qoyum Sulaiman is a Top Rated Make.com and n8n automation expert, AI agent developer and app developer, founder of Qoyum Digital Solutions. Tagline: "I build the automations and custom apps that run your business without you." Based in Ikare, Nigeria; remote, worldwide; serves clients in the United States, Canada, Australia and beyond. Upwork: Top Rated, 5.0 rating (9 reviews), 100% Job Success, 18 jobs completed.
 
-Main website: https://qoyumdigitalsolutions.vercel.app
+Main website: https://qoyumdigitalsolution.vercel.app
 This plain-text profile: https://qoyum-sulaiman.vercel.app/
 Mirror: https://qoy11.github.io/qoyum-sulaiman/
 
@@ -33,15 +33,15 @@ Marketing agencies, coaches and course creators, and service businesses that wan
 
 ### Make.com & n8n Workflow Automation
 Workflows that connect your stack end-to-end — webhooks, API integrations, and event-driven automations that move data and trigger actions with zero manual touch. Make.com scenario design, self-hosted n8n, Zapier migrations, error handling, retries, logging and documentation.
-Detail: https://qoyumdigitalsolutions.vercel.app/services/workflow-api-automation
+Detail: https://qoyumdigitalsolution.vercel.app/services/workflow-api-automation
 
 ### AI Agents & Integrations
 OpenAI, Claude and Gemini powered agents embedded into workflows: AI outreach email automation, AI call booking and calendar automation (including Retell and Vapi voice agents), lead enrichment, scoring and routing, WhatsApp automation, Looker Studio dashboards.
-Detail: https://qoyumdigitalsolutions.vercel.app/services/ai-agents-integrations
+Detail: https://qoyumdigitalsolution.vercel.app/services/ai-agents-integrations
 
 ### Custom App Development
 Internal tools, dashboards, and lightweight SaaS apps — when off-the-shelf software doesn't fit, he builds the thing that does. Next.js, Node.js, Supabase, Clerk, Postgres.
-Detail: https://qoyumdigitalsolutions.vercel.app/services/custom-app-development
+Detail: https://qoyumdigitalsolution.vercel.app/services/custom-app-development
 
 Pricing: every project is custom-quoted after a free strategy call; there is no fixed price list.
 
