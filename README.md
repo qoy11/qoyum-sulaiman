@@ -9,4 +9,4 @@ A deliberately minimal, image-free, single-page static site so search engines an
 
 Canonical placeholder: https://qoyum-sulaiman.vercel.app/ — if deployed under a different domain, update the canonical link, Open Graph URL, JSON-LD `@id`s, robots.txt sitemap line, sitemap.xml and llms.txt to match.
 
-Main website: https://qoyumdigitalsolution.vercel.app
+Main website: https://qoyumdigitalsolutions.vercel.app
