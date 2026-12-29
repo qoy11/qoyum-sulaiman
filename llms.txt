@@ -34,10 +34,13 @@ Marketing agencies, coaches and course creators, and service businesses that wan
 ### Make.com & n8n Workflow Automation
 Workflows that connect your stack end-to-end — webhooks, API integrations, and event-driven automations that move data and trigger actions with zero manual touch. Make.com scenario design, self-hosted n8n, Zapier migrations, error handling, retries, logging and documentation.
 Detail: https://qoyumdigitalsolution.vercel.app/services/workflow-api-automation
+- Make.com Automation for Agencies: https://qoyumdigitalsolution.vercel.app/services/make-com-automation-agencies
+- n8n Automation: https://qoyumdigitalsolution.vercel.app/services/n8n-automation
 
 ### AI Agents & Integrations
 OpenAI, Claude and Gemini powered agents embedded into workflows: AI outreach email automation, AI call booking and calendar automation (including Retell and Vapi voice agents), lead enrichment, scoring and routing, WhatsApp automation, Looker Studio dashboards.
 Detail: https://qoyumdigitalsolution.vercel.app/services/ai-agents-integrations
+- AI Call Booking Agent: https://qoyumdigitalsolution.vercel.app/services/ai-call-booking-agent
 
 ### Custom App Development
 Internal tools, dashboards, and lightweight SaaS apps — when off-the-shelf software doesn't fit, he builds the thing that does. Next.js, Node.js, Supabase, Clerk, Postgres.
