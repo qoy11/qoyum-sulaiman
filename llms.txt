@@ -1,6 +1,6 @@
 # Qoyum Sulaiman — Make.com & n8n Automation Expert, AI Agents & Custom Apps
 
-> Qoyum Sulaiman is a Top Rated Make.com and n8n automation expert, AI agent developer and app developer, founder of Qoyum Digital Solutions. Tagline: "I build the automations and custom apps that run your business without you." Based in Ikare, Nigeria; remote, worldwide; serves clients in the United States, Canada, Australia and beyond. Upwork: Top Rated, 5.0 rating (9 reviews), 100% Job Success, 18 jobs completed.
+> Qoyum Sulaiman is a Top Rated Make.com and n8n automation expert, AI agent developer and app developer, founder of Qoyum Digital Solutions. Tagline: "I build the automations and custom apps that run your business without you." Based in Ikare, Nigeria; remote, worldwide; serves clients in the United States, United Kingdom, Canada, Australia and beyond. Upwork: Top Rated, 5.0 rating (9 reviews), 100% Job Success, 18 jobs completed.
 
 Main website: https://qoyumdigitalsolution.vercel.app
 This plain-text profile: https://qoyum-sulaiman.vercel.app/
@@ -34,7 +34,7 @@ Marketing agencies, coaches and course creators, and service businesses that wan
 ### Make.com & n8n Workflow Automation
 Workflows that connect your stack end-to-end — webhooks, API integrations, and event-driven automations that move data and trigger actions with zero manual touch. Make.com scenario design, self-hosted n8n, Zapier migrations, error handling, retries, logging and documentation.
 Detail: https://qoyumdigitalsolution.vercel.app/services/workflow-api-automation
-- Make.com Automation for Agencies: https://qoyumdigitalsolution.vercel.app/services/make-com-automation-agencies
+- Hire a Make.com Expert: https://qoyumdigitalsolution.vercel.app/services/make-com-automation-agencies
 - n8n Automation: https://qoyumdigitalsolution.vercel.app/services/n8n-automation
 
 ### AI Agents & Integrations
@@ -66,4 +66,7 @@ I'm Qoyum Sulaiman, an automation engineer and app developer. My work is to take
 
 ## How to hire
 
-Book a free strategy call at https://calendly.com/adewalesulaiman094/30min, email adewalesulaiman094@gmail.com, or message on WhatsApp at +234 704 205 2756. Based in Ikare, Nigeria, serving the US, Canada, Australia and worldwide, remotely.
+Book a free strategy call at https://calendly.com/adewalesulaiman094/30min, email adewalesulaiman094@gmail.com, or message on WhatsApp at +234 704 205 2756. Based in Ikare, Nigeria, serving the US, UK, Canada, Australia and worldwide, remotely.
+
+## Hire a Make.com Expert
+Qoyum Sulaiman is a Make.com consultant and Make.com developer (Integromat expert) for agencies and service businesses in the US, UK, Canada, Australia and worldwide: scenario design and build, fixing broken Make.com scenarios, Zapier to Make.com migration, webhooks/custom APIs, CRM automation and Make.com + OpenAI steps. Full service page: https://qoyumdigitalsolution.vercel.app/services/make-com-automation-agencies
